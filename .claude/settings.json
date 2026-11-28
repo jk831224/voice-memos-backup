@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(~/Library/Group Containers/group.com.apple.VoiceMemos.shared/**)",
+      "Write(~/Library/Group Containers/group.com.apple.VoiceMemos.shared/**)",
+      "Bash(rm:*)"
+    ],
+    "allow": [
+      "Bash(python3 _system/voice_memos_backup.py status)",
+      "Bash(python3 _system/voice_memos_backup.py history:*)"
+    ]
+  }
+}

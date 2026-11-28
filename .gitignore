@@ -1,0 +1,18 @@
+# ── 個人資料：每個人的錄音與備份狀態，絕不上傳 ──
+/[12][0-9][0-9][0-9]/
+/index.csv
+/index.csv.tmp
+/_system/backup.db
+/_system/backup.db-*
+/_system/.lock
+/_system/logs/
+.partial-*.tmp
+
+# ── 安裝時在本機產生（含個人路徑，換電腦要重新產生）──
+/_system/VoiceMemosBackup.app/
+/_system/*.plist
+
+# ── 本機工具設定 ──
+/.claude/settings.local.json
+.DS_Store
+__pycache__/
