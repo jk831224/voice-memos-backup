@@ -245,7 +245,7 @@ YouTube 頻道[「商談，不廢話」](https://www.youtube.com/@RealBizChat)�
 
 這個專案分享的是 Beta：一套可以複製的備份做法，加上我踩過的坑。但 Beta 也有價值，它能幫你省下從零摸索的時間，讓你更快到達累積自己 Alpha 的起點。而你的 Alpha，也許就從看清楚自己需求的那一刻開始。
 
-如果你有更好的做法、踩過類似的坑，或只是想聊聊怎麼用 AI 解決生活中的問題，歡迎開 [Issue](https://github.com/jk831224/voice-memos-backup/issues)，或直接聯繫我。
+如果你有更好的做法、踩過類似的坑，或只是想聊聊怎麼用 AI 解決生活中的問題，歡迎開 [Issue](https://github.com/circuitus-lucis/voice-memos-backup/issues)，或直接聯繫我。
 
 - Instagram（貳滴）：[@2d._1224](https://www.instagram.com/2d._1224/)
 - GitHub：[@jk831224](https://github.com/jk831224)
